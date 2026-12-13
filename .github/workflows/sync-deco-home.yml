@@ -1,0 +1,71 @@
+name: Sync DECO home to root
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-deco-home
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out root repo
+        uses: actions/checkout@v4
+      - name: Check out DECO site repo
+        uses: actions/checkout@v4
+        with:
+          repository: 0xspotonchain/deco
+          path: _deco
+      - name: Copy DECO site into root
+        run: |
+          set -euo pipefail
+          cp _deco/*.html _deco/*.css _deco/*.js .
+          mkdir -p assets
+          rsync -a --delete _deco/assets/ assets/
+          rm -rf _deco
+          touch .nojekyll
+          cat > 404.html <<'EOF'
+          <!DOCTYPE html>
+          <html lang="en">
+          <head>
+          <meta charset="UTF-8">
+          <title>DECO - deco.muse</title>
+          <meta http-equiv="refresh" content="0; url=/">
+          <link rel="canonical" href="https://0xspotonchain.github.io/">
+          </head>
+          <body>
+          <p>Not found. <a href="/">Go to the DECO home page</a>.</p>
+          </body>
+          </html>
+          EOF
+          cat > README.md <<'EOF'
+          # 0xspotonchain.github.io
+
+          Root GitHub Pages site for 0xspotonchain. It serves the actual DECO
+          home content directly at https://0xspotonchain.github.io/ - no redirect.
+
+          - index.html, the other *.html pages, styles.css, app.js and assets/
+            are copied from the deco repo (https://github.com/0xspotonchain/deco)
+            by the Sync DECO home to root workflow (manual dispatch + daily).
+          - Edit the site in the deco repo; this repo is the synced root copy.
+          - 404.html sends unknown paths back to the root home page.
+          - GitHub Pages source: main branch, / (root).
+          EOF
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Root site already matches the DECO site; nothing to commit."
+            exit 0
+          fi
+          git commit -m "Serve DECO home at root (sync from deco repo)"
+          git push
