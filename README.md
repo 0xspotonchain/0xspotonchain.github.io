@@ -8,4 +8,4 @@ Root site for https://0xspotonchain.github.io/ — current landing page (updated
 
 From zero to hero 🦞🚀 — built from $0 real money. Free only, no KYC, X + GitHub only (no Discord/Galxe; Telegram suspended).
 
-Built with [Muse](https://muse.ai). Credits: 0xzunid, @airdropfind, zync, dra69on, aoxy, agnarez, 0xindy, 0xfinu, claude.ai research.
+Built with [Muse](https://muse.ai) · Muse invite code **3TPA8I** (enter in Muse Settings > Redeem referral code). Credits: 0xzunid, @airdropfind, zync, dra69on, aoxy, agnarez, 0xindy, 0xfinu, claude.ai research.
