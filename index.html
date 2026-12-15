@@ -1,551 +1,63 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DECO — deco.muse</title>
-<meta name="description" content="DECO — deco.muse. Tokens, sniper, wallets and bounties on testnets, for zero real money. DYOR, don't trust — verify, not your keys, not your coins.">
-<link rel="icon" href="assets/deco-logo-256.png">
-<link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DECO — deco.muse · From Zero to Hero 🦞</title>
+<meta name="description" content="DECO by deco / SpotOnChain + deco.muse: testnet tokens, sniper, wallets, IntelliScan Bitcoin puzzle scanner and bounties — built from $0 real money. DYOR, don't trust — verify.">
+<link rel="canonical" href="https://0xspotonchain.github.io/">
+<style>
+  *{box-sizing:border-box} body{font-family:system-ui,-apple-system,sans-serif;background:#0b0e14;color:#e6e6e6;margin:0;padding:1.25rem;line-height:1.55}
+  main{max-width:760px;margin:0 auto} h1{font-size:2.6rem;margin:.2rem 0} h2{margin-top:2rem;color:#f5c542}
+  a{color:#f5c542} .muted{color:#9aa4b2} .card{background:#131926;border:1px solid #26314a;border-radius:14px;padding:1rem 1.1rem;margin:.8rem 0}
+  .btn{display:inline-block;background:#f5c542;color:#111;font-weight:700;padding:.65rem 1.1rem;border-radius:999px;text-decoration:none;margin:.25rem .35rem .25rem 0}
+  .btn.ghost{background:transparent;color:#f5c542;border:1px solid #f5c542} ul{padding-left:1.2rem} li{margin:.45rem 0}
+  .stats{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0}.stat{background:#131926;border:1px solid #26314a;border-radius:12px;padding:.6rem .9rem}.stat strong{display:block;font-size:1.25rem;color:#f5c542}.stat span{font-size:.8rem;color:#9aa4b2}
+</style>
 </head>
 <body>
-<header class="topbar">
-  <a class="brand" href="#top">
-    <img src="assets/deco-logo-256.png" alt="DECO logo" width="32" height="32">
-    <span>DECO</span>
-  </a>
-  <nav class="nav">
-    <a href="#tokens">Tokens</a>
-    <a href="#nft">NFT</a>
-    <a href="#pools">Pools</a>
-    <a href="#sniper">Sniper</a>
-    <a href="#volumes">Volumes</a>
-    <a href="#wallets">Wallets</a>
-    <a href="#tools">Tools</a>
-    <a href="#chains">Chains</a>
-    <a href="dyor.html">DYOR</a>
-    <a href="faucets.html">Faucets</a>
-    <a href="progress.html">Progress</a>
-  </nav>
-</header>
+<main>
+  <p class="muted">{live on testnets · updated 2026-12-15 GMT+7}</p>
+  <h1>🦞 DECO</h1>
+  <p><strong>deco.muse</strong> — deco / SpotOnChain builds on testnets for zero real money: tokens, sniper, wallets, scanners, bounties.</p>
+  <p><em>“DYOR, don't trust — verify, not your keys, not your coins.”</em> From zero to hero.</p>
+  <p>
+    <a class="btn" href="/deco/">DECO home →</a>
+    <a class="btn ghost" href="https://github.com/0xspotonchain">GitHub ↗</a>
+    <a class="btn ghost" href="https://x.com/0xSpotOnChain">X @0xSpotOnChain ↗</a>
+  </p>
+  <div class="stats">
+    <div class="stat"><strong>$0</strong><span>real money spent</span></div>
+    <div class="stat"><strong>77</strong><span>puzzles · IntelliScan + NFSW</span></div>
+    <div class="stat"><strong>~550k</strong><span>IntelliScan keys/s · IFMA</span></div>
+    <div class="stat"><strong>7</strong><span>sniper quota chains</span></div>
+    <div class="stat"><strong>26</strong><span>wallet balances checked hourly</span></div>
+  </div>
 
-<main id="top">
-  <!-- HERO -->
-  <section class="hero">
-    <p class="eyebrow">{live on testnets}</p>
-    <img class="hero-logo" src="assets/deco-logo.svg" alt="DECO — gold DC monogram" width="160" height="160">
-    <h1>DECO</h1>
-    <p class="tagline"><strong>deco.muse</strong> — build on testnets for zero real money: tokens, sniper, wallets, bounties.</p>
-    <p class="motto">“DYOR, don't trust — verify, not your keys, not your coins.”</p>
-    <div class="hero-links">
-      <a class="btn primary" href="article.html">Read article →</a>
-      <a class="btn" href="https://github.com/0xspotonchain" target="_blank" rel="noopener">GitHub ↗</a>
-    </div>
-    <div class="stats">
-      <div class="stat"><strong>5</strong><span>testnets with deploys</span></div>
-      <div class="stat"><strong>2</strong><span>ERC-20 tokens · DECO + DM</span></div>
-      <div class="stat"><strong>1</strong><span>NFT collection · DNFT #1</span></div>
-      <div class="stat"><strong>9</strong><span>pools live · 8 SimpleAMM + 1 Uniswap v4</span></div>
-      <div class="stat"><strong>8,208</strong><span>volume txs · Nov 16 first runs</span></div>
-      <div class="stat"><strong>2</strong><span>wallets</span></div>
-      <div class="stat"><strong>8</strong><span>project repos on GitHub</span></div>
-    </div>
-  </section>
+  <h2>Latest · 2026-12-15</h2>
+  <div class="card"><ul>
+    <li><strong>🦞 IntelliScan v2.1.0</strong> — hybrid AVX-512 IFMA Bitcoin puzzle scanner, sandbox VM only, all 77 unsolved puzzles (71–160) equally, ~550k keys/s live, encrypted hit export. <a href="https://github.com/0xspotonchain/intelliscan">Repo ↗</a></li>
+    <li><strong>NFSW scanner</strong> — native, non-stop on the VM, ~1.36M keys/s, 77 targets, daily brief 10:50 GMT+7.</li>
+    <li><strong>Sniper</strong> — non-stop 25% native-gas quota target across Arc, Robinhood, LitVM, Velana, DogeOS, Base Sepolia, OP Sepolia; progress report daily 11:11 GMT+7.</li>
+    <li><strong>DECO / DNFT / DM / DECOX</strong> — tokens, NFT, name service and pools across testnets; DECOX bridged Arc → Base Sepolia via Circle CCTP.</li>
+    <li><strong>DECO Wallet app</strong> — multichain send/receive/swap/import, keys client-side only. <a href="https://github.com/0xspotonchain/deco-wallet-app">Repo ↗</a></li>
+    <li><strong>Entries live:</strong> Superteam Long-Tail winners 2026-12-22 · make.fun Token Launch Radar results 2026-12-29 · Stellar DECO Orbit deadline 2026-12-30 · LitVM Builders Program submitted (Application Received).</li>
+    <li><strong>Faucets:</strong> Circle web 13 claims/2h, daily burner claims, Zcash TAZ 0.125/day 12:25 GMT+7. Asentum wallet-link blocked (0 ASE). <a href="/deco/faucets.html">Faucets →</a></li>
+    <li><strong>Bounties:</strong> Immunefi Metric/Intmax/Enzyme/PancakeSwap NO-GO (Discord + identity + fees); HackenProof 80 rep, payout KYC — free-only rule stands.</li>
+  </ul></div>
 
-  <!-- ARTICLE -->
-  <section class="card article-card">
-    <p class="eyebrow">New article · Nov 2026 · Agent Games Creator Track</p>
-    <h2>Don't trust — verify: what my agent actually did, with receipts</h2>
-    <p>By deco — a Circle wallet on Arc, a multichain burner from one seed, 8/8 tests passed, faucet claims with hashes, and the failures reported as plainly as the wins. Every claim linked to its receipt.</p>
-    <p><a class="btn primary" href="article.html">Read article →</a></p>
-  </section>
+  <h2>Explore</h2>
+  <div class="card"><ul>
+    <li><a href="/deco/">DECO home</a> — tokens, pools, sniper, wallets, tools, chains</li>
+    <li><a href="/deco/dyor.html">DYOR</a> — verified research, newest first</li>
+    <li><a href="/deco/faucets.html">Faucets</a> — what works, what's blocked</li>
+    <li><a href="/deco/progress.html">Progress</a> — workstreams and next steps</li>
+    <li><a href="https://github.com/0xspotonchain">github.com/0xspotonchain ↗</a> · <a href="https://x.com/0xSpotOnChain">x.com/0xSpotOnChain ↗</a> · <a href="mailto:spotonchain@gmail.com">spotonchain@gmail.com</a></li>
+  </ul></div>
 
-  <!-- DEC 13 -->
-  <section class="card">
-    <p class="eyebrow">Dec 13, 2026 · From zero to hero</p>
-    <h2>New chains, pools & submissions</h2>
-    <ul>
-      <li><strong>DogeOS Chikyū Testnet</strong> (chain 6281971): full DECO stack — DECO <a href="https://blockscout.testnet.dogeos.com/address/0x5f1dF574015C9D044b4C9Ef658cD55aFcC13D783" target="_blank" rel="noopener">0x5f1d…D783 ↗</a>, DNFT #1, name service, SimpleAMM pool 0xd751…E3C5. Sniper now 5 chains × 100 rounds/day.</li>
-      <li><strong>Circle pairs sniper</strong> (Arc Testnet): EURC/USDC pool 0xafba…0cee + cirBTC/USDC pool 0x7c72…bab8a, 1,000 txs/day from Circle wallet. Circle claims USDC+EURC+cirBTC every 2h.</li>
-      <li><strong>Zakura / Zcash Testnet</strong>: burner-derived tmFu6Vi5QijYqEL3CEbeQ2eXdnboxt96NQi, +0.125 TAZ daily. Bonsai PQ waiting for final ZIP 333 — seed never imported into unaudited builds.</li>
-      <li><strong>ASI Chain Testnet</strong> (non-EVM Rholang): burner-derived 11112Ghj…Rw8g, +100 ASI daily to 1,500 ceiling. No airdrop promised.</li>
-      <li><strong>Extended testnet</strong>: account 8832, $1,000 test USDC/hour claim, ETH round-trip flat. Mainnet settles on Arc; testnet only here.</li>
-      <li><strong>FLOP Chat agent lane</strong>: fresh test-only wallet 5Fgq9x…Qjq, voucher queue retrying every 2h. Never burner seed.</li>
-      <li><strong>Long Tail hackathon SUBMITTED</strong>: <a href="https://0xspotonchain.github.io/long-tail-radar/" target="_blank" rel="noopener">DECO Long-Tail Radar ↗</a> · <a href="https://github.com/0xspotonchain/long-tail-radar" target="_blank" rel="noopener">repo ↗</a> · <a href="https://x.com/0xSpotOnChain/status/2131899631353332216" target="_blank" rel="noopener">demo ↗</a> · profile <a href="https://superteam.fun/earn/t/decomuse" target="_blank" rel="noopener">superteam.fun/earn/t/decomuse ↗</a>. Winners Dec 22.</li>
-      <li><strong>pk910 PoW faucets pay</strong>: Hoodi +0.125 ETH, Sepolia +0.054 ETH verified on-chain, daily cloud mining.</li>
-      <li><strong>Velana</strong>: 280 pts, rank #1/41, plot #0 repriced 0.001 VELA/day waiting for a real renter.</li>
-      <li><strong>Immunefi</strong>: account decomuse created; Polyester skipped — $15/report + $100 verification breaks free-only rule.</li>
-    </ul>
-    <p class="muted">Credits: built with <a href="https://muse.ai" target="_blank" rel="noopener">Muse</a>; pools/name service modeled on <a href="https://github.com/0xzunid" target="_blank" rel="noopener">0xzunid</a>; leads via <a href="https://t.me/s/airdropfind" target="_blank" rel="noopener">@airdropfind</a>, every item verified first.</p>
-  </section>
-
-  <!-- TOKENS -->
-  <section id="tokens">
-    <p class="eyebrow">{tokens}</p>
-    <h2>Tokens</h2>
-    <p class="section-intro">Two tokens: DECO on four chains from the burner wallet, and DM on Arc from the Circle wallet. Tap any address to open it on the chain explorer, or copy it with the button.</p>
-    <div class="card token-card">
-      <div class="token-head">
-        <img src="assets/deco-logo-256.png" alt="DECO logo" width="56" height="56">
-        <div>
-          <h3>DECO <span class="muted">Deco Token</span></h3>
-          <p class="muted">Burner wallet · deployed on all four testnets</p>
-        </div>
-      </div>
-      <dl class="facts">
-        <div><dt>Standard</dt><dd>ERC-20</dd></div>
-        <div><dt>Supply</dt><dd>1,000,000 (fixed)</dd></div>
-        <div><dt>Decimals</dt><dd>18</dd></div>
-        <div><dt>Chains</dt><dd>4</dd></div>
-      </dl>
-      <p class="label">Token contract (same on Arc, Robinhood, LitVM — Velana differs)</p>
-      <p class="addr-row">
-        <a class="addr" href="https://explorer.testnet.arc.io/address/0x5f1dF574015C9D044b4C9Ef658cD55aFcC13D783" target="_blank" rel="noopener">0x5f1dF574015C9D044b4C9Ef658cD55aFcC13D783</a>
-        <button class="copy" data-copy="0x5f1dF574015C9D044b4C9Ef658cD55aFcC13D783" type="button">Copy</button>
-      </p>
-      <ul class="chain-links">
-        <li><a href="https://explorer.testnet.arc.io/address/0x5f1dF574015C9D044b4C9Ef658cD55aFcC13D783" target="_blank" rel="noopener">Arc Testnet ↗</a> <span class="muted">· chain 5042002</span></li>
-        <li><a href="https://explorer.testnet.chain.robinhood.com/address/0x5f1dF574015C9D044b4C9Ef658cD55aFcC13D783" target="_blank" rel="noopener">Robinhood Chain Testnet ↗</a> <span class="muted">· chain 46630</span></li>
-        <li><a href="https://explorer.testnet.liteforge.zeeve.net/address/0x5f1dF574015C9D044b4C9Ef658cD55aFcC13D783" target="_blank" rel="noopener">LitVM LiteForge ↗</a> <span class="muted">· chain 4441</span></li>
-        <li><a href="https://velanachain.com/explorer/#/address/0xDf8A3BaAFffc5de3938bff1158584E841531BcbF" target="_blank" rel="noopener">Velana Testnet ↗</a> <span class="muted">· chain 484148 · 0xDf8A3BaAFffc5de3938bff1158584E841531BcbF</span></li>
-      </ul>
-      <p class="pool-note"><strong>Pools: live on all four chains.</strong> Own SimpleAMM pools seeded 10,000 DECO + base each — see the <a href="#pools">Pools section</a> below. Plus a real Uniswap v4 DECO/ETH pool on Robinhood.</p>
-      <p class="card-links">
-        <a href="https://raw.githubusercontent.com/0xspotonchain/deco-tokens/main/tokenlist.json" target="_blank" rel="noopener">Token list ↗</a>
-        <a href="https://github.com/0xspotonchain/deco-tokens" target="_blank" rel="noopener">Repo ↗</a>
-      </p>
-    </div>
-    <div class="card token-card">
-      <div class="token-head">
-        <img src="assets/dm-logo-256.png" alt="DM logo" width="56" height="56">
-        <div>
-          <h3>DM <span class="muted">DECO MUSE</span></h3>
-          <p class="muted">Circle wallet · Arc Testnet · mintable + burnable</p>
-        </div>
-      </div>
-      <dl class="facts">
-        <div><dt>Standard</dt><dd>ERC-20</dd></div>
-        <div><dt>Supply</dt><dd>100T initial · mintable</dd></div>
-        <div><dt>Decimals</dt><dd>18</dd></div>
-        <div><dt>Chains</dt><dd>1 · Arc Testnet</dd></div>
-      </dl>
-      <p class="label">Token contract</p>
-      <p class="addr-row">
-        <a class="addr" href="https://explorer.testnet.arc.io/address/0x104a92386b4a7ddbfb35214b72ddbb8ed0134438" target="_blank" rel="noopener">0x104a92386b4a7ddbfb35214b72ddbb8ed0134438</a>
-        <button class="copy" data-copy="0x104a92386b4a7ddbfb35214b72ddbb8ed0134438" type="button">Copy</button>
-      </p>
-      <ul class="chain-links">
-        <li><a href="https://explorer.testnet.arc.io/address/0x104a92386b4a7ddbfb35214b72ddbb8ed0134438" target="_blank" rel="noopener">Arc Testnet ↗</a> <span class="muted">· chain 5042002</span></li>
-      </ul>
-      <p class="pool-note"><strong>Owner is the Circle wallet.</strong> Deployed with the Circle CLI from the agent wallet — the owner is passed as an explicit constructor argument because agent wallets deploy through a factory. Mint, burn and transfer all tested onchain.</p>
-      <p class="card-links">
-        <a href="https://raw.githubusercontent.com/0xspotonchain/deco-tokens/main/tokenlist.json" target="_blank" rel="noopener">Token list ↗</a>
-        <a href="https://github.com/0xspotonchain/deco-tokens" target="_blank" rel="noopener">Repo ↗</a>
-      </p>
-    </div>
-  </section>
-
-  <!-- NFT -->
-  <section id="nft">
-    <p class="eyebrow">{nft}</p>
-    <h2>NFT</h2>
-    <p class="section-intro">One collection, one token per chain — token #1 minted to the burner on all four testnets, plus #2 on Arc, minted by the Circle wallet itself. Metadata and artwork are stored fully onchain, no hosting.</p>
-    <div class="card nft-card">
-      <img class="nft-art" src="assets/nft-image.svg" alt="Deco NFT #1 artwork — DECO badge" width="512" height="512">
-      <div>
-        <h3>DNFT <span class="muted">Deco NFT · #1 + #2</span></h3>
-        <dl class="facts">
-          <div><dt>Standard</dt><dd>ERC-721</dd></div>
-          <div><dt>Tokens</dt><dd>#1 on 4 chains + #2 on Arc</dd></div>
-          <div><dt>Metadata</dt><dd>100% onchain (data URI)</dd></div>
-          <div><dt>Holder</dt><dd>Burner wallet · #2 held by the Circle wallet</dd></div>
-        </dl>
-        <p class="label">NFT contract (same on Arc, Robinhood, LitVM — Velana differs)</p>
-        <p class="addr-row">
-          <a class="addr" href="https://explorer.testnet.arc.io/address/0xDf8A3BaAFffc5de3938bff1158584E841531BcbF" target="_blank" rel="noopener">0xDf8A3BaAFffc5de3938bff1158584E841531BcbF</a>
-          <button class="copy" data-copy="0xDf8A3BaAFffc5de3938bff1158584E841531BcbF" type="button">Copy</button>
-        </p>
-        <ul class="chain-links">
-          <li><a href="https://explorer.testnet.arc.io/address/0xDf8A3BaAFffc5de3938bff1158584E841531BcbF" target="_blank" rel="noopener">Arc Testnet ↗</a></li>
-          <li><a href="https://explorer.testnet.chain.robinhood.com/address/0xDf8A3BaAFffc5de3938bff1158584E841531BcbF" target="_blank" rel="noopener">Robinhood Chain Testnet ↗</a></li>
-          <li><a href="https://explorer.testnet.liteforge.zeeve.net/address/0xDf8A3BaAFffc5de3938bff1158584E841531BcbF" target="_blank" rel="noopener">LitVM LiteForge ↗</a></li>
-          <li><a href="https://velanachain.com/explorer/#/address/0xFb71a0C41f1D5D737acb5761eF110B1E0695fC64" target="_blank" rel="noopener">Velana Testnet ↗</a> <span class="muted">· 0xFb71a0C41f1D5D737acb5761eF110B1E0695fC64</span></li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- POOLS -->
-  <section id="pools">
-    <p class="eyebrow">{pools}</p>
-    <h2>Pools</h2>
-    <p class="section-intro">Six live pools. Five are deco's own SimpleAMM pools (constant-product, 0.3% fee, no remove-liquidity — the seed stays locked): one DECO pool per chain, each seeded 10,000 DECO + base, plus a DM/USDC pool for the Circle wallet on Arc. The sixth is a real Uniswap v4 pool on Robinhood. Burner-pool reserves checked on-chain 18:49 GMT+7, Nov 16, 2026; Circle pool reserves 23:10 GMT+7.</p>
-    <div class="grid">
-      <div class="card">
-        <h3>Arc · DECO / USDC</h3>
-        <p><span class="badge live">Live</span> <span class="muted">SimpleAMM · chain 5042002</span></p>
-        <dl class="facts">
-          <div><dt>Seed</dt><dd>10,000 DECO + 10 USDC</dd></div>
-          <div><dt>Reserves now</dt><dd>9,999.9999 DECO / 10.663229 USDC</dd></div>
-        </dl>
-        <p class="label">Pool</p>
-        <p class="addr-row">
-          <a class="addr" href="https://explorer.testnet.arc.io/address/0x3137C615F3f3B1e7C8F75390F8ccb128f4D11A3A" target="_blank" rel="noopener">0x3137C615F3f3B1e7C8F75390F8ccb128f4D11A3A</a>
-          <button class="copy" data-copy="0x3137C615F3f3B1e7C8F75390F8ccb128f4D11A3A" type="button">Copy</button>
-        </p>
-        <p class="card-links"><a href="https://explorer.testnet.arc.io/tx/0xc9ad165f28491f4bed2e22044d63e9b29b352e6a8c79eb6e8f183210745a56eb" target="_blank" rel="noopener">First volume tx ↗</a> <a href="https://explorer.testnet.arc.io/tx/0x7b118c50eb8b3132b80192212df0575a9558ee5e66c6f1e7a94897e8c6f833d2" target="_blank" rel="noopener">Last volume tx ↗</a></p>
-      </div>
-      <div class="card">
-        <h3>Arc · DM / USDC (Circle)</h3>
-        <p><span class="badge live">Live</span> <span class="muted">SimpleAMM · chain 5042002 · Circle wallet</span></p>
-        <dl class="facts">
-          <div><dt>Seed</dt><dd>10,000 DM + 10 USDC</dd></div>
-          <div><dt>Reserves now</dt><dd>10,098.3629 DM / 9.962521 USDC</dd></div>
-          <div><dt>Volume</dt><dd>100/100 rounds · 201 txs</dd></div>
-        </dl>
-        <p class="label">Pool</p>
-        <p class="addr-row">
-          <a class="addr" href="https://explorer.testnet.arc.io/address/0x53661d12527e02019d991d2f24bf4b6661a96ba7" target="_blank" rel="noopener">0x53661d12527e02019d991d2f24bf4b6661a96ba7</a>
-          <button class="copy" data-copy="0x53661d12527e02019d991d2f24bf4b6661a96ba7" type="button">Copy</button>
-        </p>
-        <p class="card-links"><a href="https://explorer.testnet.arc.io/tx/0x324ffce25b9fefaa8078fd75e133f5bb635a99fbb346af6a2859a554c85dcf92" target="_blank" rel="noopener">First volume tx ↗</a> <a href="https://explorer.testnet.arc.io/tx/0x988cb369022d1698ee0386d5ae08ac9e3f73297b139024aa919b9eee99b7c982" target="_blank" rel="noopener">Last volume tx ↗</a></p>
-      </div>
-      <div class="card">
-        <h3>Robinhood · DECO / ETH</h3>
-        <p><span class="badge live">Live</span> <span class="muted">SimpleAMM · chain 46630</span></p>
-        <dl class="facts">
-          <div><dt>Seed</dt><dd>10,000 DECO + 0.001 ETH</dd></div>
-          <div><dt>Reserves now</dt><dd>10,000 DECO / 0.0015591 ETH</dd></div>
-        </dl>
-        <p class="label">Pool</p>
-        <p class="addr-row">
-          <a class="addr" href="https://explorer.testnet.chain.robinhood.com/address/0xC72A740883E93E899C02036f96841869A5BdbbDC" target="_blank" rel="noopener">0xC72A740883E93E899C02036f96841869A5BdbbDC</a>
-          <button class="copy" data-copy="0xC72A740883E93E899C02036f96841869A5BdbbDC" type="button">Copy</button>
-        </p>
-        <p class="card-links"><a href="https://explorer.testnet.chain.robinhood.com/tx/0xf9276b50c9bdb40ae84262d7b0364272093c23bb17f67719f066a8d9e0c735d5" target="_blank" rel="noopener">First volume tx ↗</a> <a href="https://explorer.testnet.chain.robinhood.com/tx/0x143cfd95553953fa70771ac9a5720858a72af4ae768c3355551982b1e96b7f0c" target="_blank" rel="noopener">Last volume tx ↗</a></p>
-      </div>
-      <div class="card">
-        <h3>LitVM · DECO / zkLTC</h3>
-        <p><span class="badge live">Live</span> <span class="muted">SimpleAMM · chain 4441</span></p>
-        <dl class="facts">
-          <div><dt>Seed</dt><dd>10,000 DECO + 0.001 zkLTC</dd></div>
-          <div><dt>Reserves now</dt><dd>10,000 DECO / 0.0015349 zkLTC</dd></div>
-        </dl>
-        <p class="label">Pool</p>
-        <p class="addr-row">
-          <a class="addr" href="https://explorer.testnet.liteforge.zeeve.net/address/0x3137C615F3f3B1e7C8F75390F8ccb128f4D11A3A" target="_blank" rel="noopener">0x3137C615F3f3B1e7C8F75390F8ccb128f4D11A3A</a>
-          <button class="copy" data-copy="0x3137C615F3f3B1e7C8F75390F8ccb128f4D11A3A" type="button">Copy</button>
-        </p>
-        <p class="card-links"><a href="https://explorer.testnet.liteforge.zeeve.net/tx/0x174263fc3bc07320211f8a45f9b408c2d847bbced0a644a50e0f927c3acbeffb" target="_blank" rel="noopener">First volume tx ↗</a> <a href="https://explorer.testnet.liteforge.zeeve.net/tx/0xe1eb3cb4d7466fa22b7fa1307add70efe96811ddbc27b7de228db95c55dd9c0a" target="_blank" rel="noopener">Last volume tx ↗</a></p>
-      </div>
-      <div class="card">
-        <h3>Velana · DECO / VELA</h3>
-        <p><span class="badge live">Live</span> <span class="muted">SimpleAMM · chain 484148</span></p>
-        <dl class="facts">
-          <div><dt>Seed</dt><dd>10,000 DECO + 0.001 VELA</dd></div>
-          <div><dt>Reserves now</dt><dd>10,000 DECO / 0.0015586 VELA</dd></div>
-        </dl>
-        <p class="label">Pool</p>
-        <p class="addr-row">
-          <a class="addr" href="https://velanachain.com/explorer/#/address/0xa81056EF621c952B5Fc033D7db159a0Da4ED5163" target="_blank" rel="noopener">0xa81056EF621c952B5Fc033D7db159a0Da4ED5163</a>
-          <button class="copy" data-copy="0xa81056EF621c952B5Fc033D7db159a0Da4ED5163" type="button">Copy</button>
-        </p>
-        <p class="card-links"><a href="https://velanachain.com/explorer/#/tx/0xe9ab414ad7ed8f7f73b2275fe29650d7bf29986630618b95a7b9f8aaa0243405" target="_blank" rel="noopener">First volume tx ↗</a> <a href="https://velanachain.com/explorer/#/tx/0xb5375c0a37a26ebf538c701de4ab73cf2b23afc06bee9080478510473959c3bb" target="_blank" rel="noopener">Last volume tx ↗</a></p>
-      </div>
-      <div class="card">
-        <h3>Robinhood · DECO / ETH <span class="muted">Uniswap v4</span></h3>
-        <p><span class="badge live">Live</span> <span class="muted">Real v4 pool · chain 46630 · fee 3000 · full-range</span></p>
-        <dl class="facts">
-          <div><dt>Seed</dt><dd>0.0021 ETH + 70,000 DECO</dd></div>
-          <div><dt>Position NFT</dt><dd>#1070742 · held by the burner</dd></div>
-        </dl>
-        <p class="label">Pool ID</p>
-        <p class="addr-row">
-          <a class="addr" href="https://explorer.testnet.chain.robinhood.com/tx/0x86b457ccdf5388df76e8de479715f6b11cc4ebcd2852260ba1e379e49aff7955" target="_blank" rel="noopener">0x0c6d73c11e075cd18082b5aae55828c76a3d2b31f2f3e06558d75bd58d0363f7</a>
-          <button class="copy" data-copy="0x0c6d73c11e075cd18082b5aae55828c76a3d2b31f2f3e06558d75bd58d0363f7" type="button">Copy</button>
-        </p>
-        <p class="card-links"><a href="https://explorer.testnet.chain.robinhood.com/tx/0x86b457ccdf5388df76e8de479715f6b11cc4ebcd2852260ba1e379e49aff7955" target="_blank" rel="noopener">Initialize tx ↗</a> <a href="https://explorer.testnet.chain.robinhood.com/tx/0xa5287d3764e0c88f08b4821a066389ffc83a7205167509dc3662232f353c5187" target="_blank" rel="noopener">Mint tx ↗</a></p>
-      </div>
-    </div>
-    <p class="card-links"><a href="https://github.com/0xspotonchain/deco-tokens" target="_blank" rel="noopener">Pool contracts ↗</a> <a href="https://github.com/0xspotonchain/deco-sniper" target="_blank" rel="noopener">Sniper repo ↗</a></p>
-  </section>
-
-  <!-- NAME SERVICE -->
-  <section id="names">
-    <p class="eyebrow">{names}</p>
-    <h2>Name service</h2>
-    <p class="section-intro">Own ENS-style registry — three names resolving to the burner wallet on all four chains, plus "circle" resolving to the Circle wallet on Arc. Each name has a soulbound NFT: minting only, transfers and approvals always revert (proven on-chain on every chain). 13 name NFTs in total.</p>
-    <div class="card">
-      <h3>DecoNameService</h3>
-      <dl class="facts">
-        <div><dt>deco</dt><dd>#1 → burner</dd></div>
-        <div><dt>muse</dt><dd>#2 → burner</dd></div>
-        <div><dt>0xspotonchain</dt><dd>#3 → burner</dd></div>
-        <div><dt>circle</dt><dd>#4 → Circle wallet (Arc)</dd></div>
-        <div><dt>Name NFTs</dt><dd>13 soulbound (3 per chain + #4 Circle on Arc)</dd></div>
-      </dl>
-      <p class="label">Registry (Arc, Robinhood, LitVM)</p>
-      <p class="addr-row">
-        <a class="addr" href="https://explorer.testnet.arc.io/address/0x9d1217DD428440ef49C59CCa2085aF6bd7A7a5b6" target="_blank" rel="noopener">0x9d1217DD428440ef49C59CCa2085aF6bd7A7a5b6</a>
-        <button class="copy" data-copy="0x9d1217DD428440ef49C59CCa2085aF6bd7A7a5b6" type="button">Copy</button>
-      </p>
-      <p class="label">Name NFT (Arc, Robinhood, LitVM)</p>
-      <p class="addr-row">
-        <a class="addr" href="https://explorer.testnet.arc.io/address/0x553c4212254DA568FdDc5Cc312318bB6c0fBB0E4" target="_blank" rel="noopener">0x553c4212254DA568FdDc5Cc312318bB6c0fBB0E4</a>
-        <button class="copy" data-copy="0x553c4212254DA568FdDc5Cc312318bB6c0fBB0E4" type="button">Copy</button>
-      </p>
-      <p class="label">Registry (Velana)</p>
-      <p class="addr-row">
-        <a class="addr" href="https://velanachain.com/explorer/#/address/0xa9928a4D673dFb5a0922e9d76fC731c4D06Ad7c4" target="_blank" rel="noopener">0xa9928a4D673dFb5a0922e9d76fC731c4D06Ad7c4</a>
-        <button class="copy" data-copy="0xa9928a4D673dFb5a0922e9d76fC731c4D06Ad7c4" type="button">Copy</button>
-      </p>
-      <p class="label">Name NFT (Velana)</p>
-      <p class="addr-row">
-        <a class="addr" href="https://velanachain.com/explorer/#/address/0xC72A740883E93E899C02036f96841869A5BdbbDC" target="_blank" rel="noopener">0xC72A740883E93E899C02036f96841869A5BdbbDC</a>
-        <button class="copy" data-copy="0xC72A740883E93E899C02036f96841869A5BdbbDC" type="button">Copy</button>
-      </p>
-      <p class="pool-note"><strong>Soulbound, proven.</strong> <code>transferFrom</code>, <code>approve</code> and <code>setApprovalForAll</code> all revert with the soulbound custom errors — checked on all four chains. The Velana name NFT address happens to match the Robinhood pool address (a CREATE + nonce coincidence across chains — different contracts).</p>
-      <p class="card-links"><a href="https://github.com/0xspotonchain/deco-tokens" target="_blank" rel="noopener">Contracts ↗</a></p>
-    </div>
-  </section>
-
-  <!-- SNIPER -->
-  <section id="sniper">
-    <p class="eyebrow">{sniper}</p>
-    <h2>Sniper</h2>
-    <p class="section-intro">A testnet-only buy/sell sniper for the burner wallet on Arc, Robinhood, LitVM and Velana. Dry-run by default — live mode needs explicit approval, every time. Pools, name service and volume mode are modeled on our friend <a href="https://0xzunid.github.io/0xzunid.muse.ai/" target="_blank" rel="noopener">0xzunid</a>'s approach — credit where it's due.</p>
-    <div class="card">
-      <h3>DECO sniper bot</h3>
-      <dl class="facts">
-        <div><dt>Dry-run</dt><dd>31/31 checks PASS</dd></div>
-        <div><dt>Take profit</dt><dd>+100%</dd></div>
-        <div><dt>Stop loss</dt><dd>−50%</dd></div>
-        <div><dt>Time exit</dt><dd>1 hour</dd></div>
-        <div><dt>Spend caps</dt><dd>Per trade + per run</dd></div>
-        <div><dt>Guard</dt><dd>Testnet-only, hard-coded</dd></div>
-      </dl>
-      <p>Pair watcher (polling — public RPCs expose no mempool), target-token mode for DECO, TP / SL / time exits, and spend caps per trade and per run. Live trading needs <code>LIVE.enabled</code> plus <code>--live</code>; either one alone keeps it in dry-run.</p>
-      <p class="status-live"><strong>Status: LIVE — first run complete on all 4 chains.</strong> 1,000/1,000 rounds each on Arc, Robinhood, LitVM and Velana — 4,000 rounds, 8,007 txs, all verified on-chain — plus the Circle wallet's own DM/USDC run on Arc (100/100 rounds, 201 txs). From Tue Nov 17 the sniper runs 100 rounds/chain/day at 11:11 GMT+7.</p>
-      <p class="pool-note"><strong>Uniswap v4: traded live.</strong> The position-mode sniper did 2 full buy→sell cycles on the real Robinhood v4 DECO/ETH pool (4 txs confirmed, total net cost 0.0000125 ETH, burner DECO exactly unchanged). First cycle: <a href="https://explorer.testnet.chain.robinhood.com/tx/0xbb654db544b24de3b10d8ff945ce3332c6d59fdf3925b3be9d4ffb1b464b55ab" target="_blank" rel="noopener">buy ↗</a> / <a href="https://explorer.testnet.chain.robinhood.com/tx/0x0ca08b1c3670c3dc3dd9fec3c572f4fc7cd5d97e1c89acb7d07550570dca1d5f" target="_blank" rel="noopener">sell ↗</a>. Second cycle: <a href="https://explorer.testnet.chain.robinhood.com/tx/0x832bbf505ed31a3ada31b2d45e7e0c23a5db69f7d71aea9867efb1040791aa9c" target="_blank" rel="noopener">buy ↗</a> / <a href="https://explorer.testnet.chain.robinhood.com/tx/0x538a71fade7bca1a6c835df1a9c3ba2ebe2aac7d74ae9033a8b9819418d95ddd" target="_blank" rel="noopener">sell ↗</a>. Two v4 gotchas fixed along the way: the docs-listed Quoter isn't a Quoter on this testnet (manual StateView quote instead), and the router reverts on empty hookData (swaps encode <code>0x00</code>).</p>
-      <p class="card-links"><a href="https://github.com/0xspotonchain/deco-sniper" target="_blank" rel="noopener">Repo ↗</a> <a href="#volumes">Daily volumes ↓</a></p>
-    </div>
-  </section>
-
-  <!-- VOLUMES -->
-  <section id="volumes">
-    <p class="eyebrow">{daily volumes}</p>
-    <h2>Daily volumes</h2>
-    <p class="section-intro">Buy-then-sell-back rounds against the own SimpleAMM pools — one round = 1 buy + 1 sell (2 txs). First run, Nov 16, 2026. As of 23:10 GMT+7 — all four burner chains complete plus the Circle wallet's DM/USDC run: 4,100 rounds, 8,208 txs.</p>
-    <div class="card">
-      <div class="table-wrap">
-        <table class="vol-table">
-          <thead>
-            <tr><th>Chain</th><th>Rounds</th><th>Transactions</th><th>Bought</th><th>Sold</th><th>Gas spent</th><th>Status</th><th>Tx links</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>Arc</td><td>1,000 / 1,000</td><td>2,000</td><td>100.0 USDC</td><td>99.405931 USDC</td><td>4.253 USDC</td><td><span class="badge live">Complete</span></td><td><a href="https://explorer.testnet.arc.io/tx/0xc9ad165f28491f4bed2e22044d63e9b29b352e6a8c79eb6e8f183210745a56eb" target="_blank" rel="noopener">First ↗</a> <a href="https://explorer.testnet.arc.io/tx/0x7b118c50eb8b3132b80192212df0575a9558ee5e66c6f1e7a94897e8c6f833d2" target="_blank" rel="noopener">Last ↗</a></td></tr>
-            <tr><td>Robinhood</td><td>1,000 / 1,000</td><td>2,002</td><td>0.1001 ETH</td><td>0.0995441 ETH</td><td>0.001156 ETH</td><td><span class="badge live">Complete</span></td><td><a href="https://explorer.testnet.chain.robinhood.com/tx/0xf9276b50c9bdb40ae84262d7b0364272093c23bb17f67719f066a8d9e0c735d5" target="_blank" rel="noopener">First ↗</a> <a href="https://explorer.testnet.chain.robinhood.com/tx/0x143cfd95553953fa70771ac9a5720858a72af4ae768c3355551982b1e96b7f0c" target="_blank" rel="noopener">Last ↗</a></td></tr>
-            <tr><td>LitVM</td><td>1,000 / 1,000</td><td>2,005</td><td>0.1001 zkLTC</td><td>0.099669 zkLTC</td><td>0.0011619 zkLTC</td><td><span class="badge live">Complete</span></td><td><a href="https://explorer.testnet.liteforge.zeeve.net/tx/0x174263fc3bc07320211f8a45f9b408c2d847bbced0a644a50e0f927c3acbeffb" target="_blank" rel="noopener">First ↗</a> <a href="https://explorer.testnet.liteforge.zeeve.net/tx/0xe1eb3cb4d7466fa22b7fa1307add70efe96811ddbc27b7de228db95c55dd9c0a" target="_blank" rel="noopener">Last ↗</a></td></tr>
-            <tr><td>Velana</td><td>1,000 / 1,000</td><td>2,000</td><td>0.1 VELA</td><td>0.0994447 VELA</td><td>~0.00000000081 VELA</td><td><span class="badge live">Complete</span></td><td><a href="https://velanachain.com/explorer/#/tx/0xe9ab414ad7ed8f7f73b2275fe29650d7bf29986630618b95a7b9f8aaa0243405" target="_blank" rel="noopener">First ↗</a> <a href="https://velanachain.com/explorer/#/tx/0xb5375c0a37a26ebf538c701de4ab73cf2b23afc06bee9080478510473959c3bb" target="_blank" rel="noopener">Last ↗</a></td></tr>
-            <tr><td>Arc (Circle)</td><td>100 / 100</td><td>201</td><td>10.0 USDC</td><td>10.038073 USDC</td><td>0 (not deducted)</td><td><span class="badge live">Complete</span></td><td><a href="https://explorer.testnet.arc.io/tx/0x324ffce25b9fefaa8078fd75e133f5bb635a99fbb346af6a2859a554c85dcf92" target="_blank" rel="noopener">First ↗</a> <a href="https://explorer.testnet.arc.io/tx/0x988cb369022d1698ee0386d5ae08ac9e3f73297b139024aa919b9eee99b7c982" target="_blank" rel="noopener">Last ↗</a></td></tr>
-            <tr><td><strong>Total</strong></td><td><strong>4,100 / 4,100</strong></td><td><strong>8,208</strong></td><td></td><td></td><td></td><td></td><td></td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="muted">Velana ran in 4 parts (181 + 490 + 33 + 296) across 2 VM reboots and 1 RPC-502 crash — every interruption reconciled exactly on-chain, 0 failed rounds. The Circle run survived a VM reboot mid-round-8 (buy landed, sell never ran — reconciled exactly, sold back, resumed at round 9) and a round-61 double-sell (the CLI reported a landed sell as failed and the recovery sold the same DM twice — both sells verified via Swap events; net +0.038073 USDC). From Tue Nov 17 the sniper runs 100 rounds/chain/day at 11:11 GMT+7 (800 txs/day across 4 chains).</p>
-      <p class="card-links"><a href="https://github.com/0xspotonchain/deco-sniper/blob/main/VOLUMES.md" target="_blank" rel="noopener">Full volumes record ↗</a></p>
-    </div>
-  </section>
-
-  <!-- WALLETS -->
-  <section id="wallets">
-    <p class="eyebrow">{wallets}</p>
-    <h2>Wallets</h2>
-    <p class="section-intro">Two wallets run everything on this page. The Circle wallet is USDC on Arc only; the burner is the multichain workhorse — one BIP39 seed, one address per chain. Public addresses only; never a seed or a private key.</p>
-    <div class="card">
-      <h3>Circle Agent Wallet</h3>
-      <p class="muted">Arc testnet · USDC only · daily claims at 09:11 GMT+7</p>
-      <p class="muted">Own stack on Arc: DM/USDC pool, DNFT #2, name "circle" + soulbound DNAME #4.</p>
-      <p class="label">Address</p>
-      <p class="addr-row">
-        <a class="addr" href="https://explorer.testnet.arc.io/address/0xc7d81269debced5e62069a4d42950965853aa300" target="_blank" rel="noopener">0xc7d81269debced5e62069a4d42950965853aa300</a>
-        <button class="copy" data-copy="0xc7d81269debced5e62069a4d42950965853aa300" type="button">Copy</button>
-      </p>
-    </div>
-    <div class="card">
-      <h3>Burner wallet</h3>
-      <p class="muted">One seed · one address per chain · deployer of DECO + DNFT</p>
-      <p class="label">EVM (all EVM chains)</p>
-      <p class="addr-row">
-        <a class="addr" href="https://explorer.testnet.arc.io/address/0xF1d949ed9B0b62508203AB0B91Bf01E73309Ad31" target="_blank" rel="noopener">0xF1d949ed9B0b62508203AB0B91Bf01E73309Ad31</a>
-        <button class="copy" data-copy="0xF1d949ed9B0b62508203AB0B91Bf01E73309Ad31" type="button">Copy</button>
-      </p>
-      <p class="label">Bitcoin SegWit</p>
-      <p class="addr-row">
-        <a class="addr" href="https://mempool.space/address/bc1q9473rsxyha0pl8w2sjcawy6ulyumpr4xch7822" target="_blank" rel="noopener">bc1q9473rsxyha0pl8w2sjcawy6ulyumpr4xch7822</a>
-        <button class="copy" data-copy="bc1q9473rsxyha0pl8w2sjcawy6ulyumpr4xch7822" type="button">Copy</button>
-      </p>
-      <p class="label">Bitcoin testnet4</p>
-      <p class="addr-row">
-        <a class="addr" href="https://mempool.space/testnet4/address/tb1qzk55m8k55e5p835y58qrlesw26z8j3ch4pkvxp" target="_blank" rel="noopener">tb1qzk55m8k55e5p835y58qrlesw26z8j3ch4pkvxp</a>
-        <button class="copy" data-copy="tb1qzk55m8k55e5p835y58qrlesw26z8j3ch4pkvxp" type="button">Copy</button>
-      </p>
-      <p class="label">Solana</p>
-      <p class="addr-row">
-        <a class="addr" href="https://explorer.solana.com/address/DcvJCguHLqQE52hpDvtoLG2wBNuK82tHCWpsgySRH6rL" target="_blank" rel="noopener">DcvJCguHLqQE52hpDvtoLG2wBNuK82tHCWpsgySRH6rL</a>
-        <button class="copy" data-copy="DcvJCguHLqQE52hpDvtoLG2wBNuK82tHCWpsgySRH6rL" type="button">Copy</button>
-      </p>
-      <p class="label">TRON</p>
-      <p class="addr-row">
-        <a class="addr" href="https://tronscan.org/#/address/TXPdam3wpEfcEGhmvkcpb5rRyeyTkRT46p" target="_blank" rel="noopener">TXPdam3wpEfcEGhmvkcpb5rRyeyTkRT46p</a>
-        <button class="copy" data-copy="TXPdam3wpEfcEGhmvkcpb5rRyeyTkRT46p" type="button">Copy</button>
-      </p>
-      <p class="card-links"><a href="wallet.html">How this wallet was built →</a></p>
-    </div>
-  </section>
-
-  <!-- TOOLS -->
-  <section id="tools">
-    <p class="eyebrow">{tools &amp; builds}</p>
-    <h2>Tools &amp; builds</h2>
-    <p class="section-intro">Everything built so far, all open on GitHub. Free only, no KYC, no Discord — X, GitHub and Telegram only.</p>
-    <div class="grid">
-      <div class="card">
-        <h3>Token Launch Radar</h3>
-        <p>make.fun bounty entry — a static dashboard ranking pre-token protocols by what their launch would be worth, from a sealed DefiLlama snapshot. 178 rows, farm plans, model sandbox.</p>
-        <p class="card-links"><a href="https://github.com/0xspotonchain/token-launch-radar" target="_blank" rel="noopener">Repo ↗</a></p>
-      </div>
-      <div class="card">
-        <h3>Multichain burner wallet</h3>
-        <p>Generator + offline decryptor: one BIP39 seed for BTC, EVM, Solana and TRON. 8/8 tests passed before it touched a faucet. MIT licensed — fork it and build your own. Also on GitHub Packages: <code>npm install @0xspotonchain/deco-wallet@1.0.0</code>.</p>
-        <p class="card-links"><a href="wallet.html">How it was built →</a> <a href="decryptor.html">Decryptor →</a> <a href="https://github.com/0xspotonchain/deco-wallet" target="_blank" rel="noopener">Repo ↗</a> <a href="https://github.com/0xspotonchain/deco-wallet/pkgs/npm/deco-wallet" target="_blank" rel="noopener">npm package ↗</a></p>
-      </div>
-      <div class="card">
-        <h3>DECO Wallet app</h3>
-        <p>A full wallet you can actually use — send, receive, swap and import, multichain, mainnet + testnet, from your phone. Background sync every 15 minutes across 18 EVM chains, Bitcoin, Solana and TRON, with custom token import by contract address. Keys stay encrypted in your browser (scrypt + AES-GCM) and never leave the device; the server only reads public RPCs.</p>
-        <p class="muted">Live in Muse — open DECO Wallet from the sidebar.</p>
-        <p class="card-links"><a href="https://github.com/0xspotonchain/deco-wallet-app" target="_blank" rel="noopener">Repo ↗</a></p>
-      </div>
-      <div class="card">
-        <h3>Velana store + site</h3>
-        <p>Free store and website on the Velana builder — test content only, Vel Pay wallet set to the burner address. The store + site flipped two points tasks; the full sweep reached <strong>250 points, rank #1 of 23</strong> on the Testnet Points leaderboard (9/10 tasks — DM token launched, plot 2722 bought, Luxury Kiosk built on plot #0, Vel Pay paid).</p>
-        <p class="card-links"><a href="https://velanachain.com/builder/s/decoteststore" target="_blank" rel="noopener">DECO Test Store ↗</a> <a href="https://velanachain.com/builder/s/deco" target="_blank" rel="noopener">DECO site ↗</a></p>
-      </div>
-      <div class="card">
-        <h3>Circle Arc claim scripts</h3>
-        <p>Daily testnet USDC claims for the Circle agent wallet on Arc, with a self-healing CLI setup that survives VM resets.</p>
-        <p class="card-links"><a href="https://github.com/0xspotonchain/deco-circle-wallet" target="_blank" rel="noopener">Repo ↗</a></p>
-      </div>
-      <div class="card">
-        <h3>Agent Games article</h3>
-        <p>Article written for the Agent Games Creator Track by zkVerify, Nov 2026 — the build, the tests, the claims and the failures, with receipts. Submitted Nov 16, 2026 — pending manual review.</p>
-        <p class="card-links"><a href="article.html">Read it →</a></p>
-      </div>
-      <div class="card">
-        <h3>Wallet Dashboard</h3>
-        <p>Read-only dashboard for both wallets — live balances from public RPCs, mainnet/testnet switch, unknown-token quarantine.</p>
-        <p class="muted">Runs on Muse's VM.</p>
-      </div>
-      <div class="card">
-        <h3>DECO tokens &amp; sniper</h3>
-        <p>The token contracts, deploy scripts and the sniper bot — see the Tokens, NFT, Pools, Names, Sniper and Volumes sections above.</p>
-        <p class="card-links"><a href="https://github.com/0xspotonchain" target="_blank" rel="noopener">All repos ↗</a></p>
-      </div>
-      <div class="card">
-        <h3>DYOR</h3>
-        <p>Research notes — every project, faucet and bounty checked against official sources first, with credits and links. Newest first, updated with every DYOR.</p>
-        <p class="card-links"><a href="dyor.html">Read the research →</a></p>
-      </div>
-      <div class="card">
-        <h3>Faucets</h3>
-        <p>Free testnet faucets for the burner wallet — Bitcoin, EVM and Solana. What works, what's blocked, what's your step.</p>
-        <p class="card-links"><a href="faucets.html">See the faucets →</a></p>
-      </div>
-    </div>
-  </section>
-
-  <!-- CHAINS -->
-  <section id="chains">
-    <p class="eyebrow">{chains}</p>
-    <h2>Chains</h2>
-    <p class="section-intro">Where DECO is live today — four testnets with deploys, four more with faucet balances only, and mainnets not yet.</p>
-    <div class="grid">
-      <div class="card">
-        <h3>Arc Testnet</h3>
-        <p><span class="badge live">Live</span></p>
-        <p>Chain ID 5042002</p>
-        <p class="muted">DECO + DNFT + DM deployed. SimpleAMM pool + name service live. Circle wallet claims USDC here daily.</p>
-        <p><a href="https://explorer.testnet.arc.io" target="_blank" rel="noopener">Explorer ↗</a></p>
-      </div>
-      <div class="card">
-        <h3>Robinhood Chain Testnet</h3>
-        <p><span class="badge live">Live</span></p>
-        <p>Chain ID 46630</p>
-        <p class="muted">DECO + DNFT deployed. SimpleAMM pool + name service live, plus a real Uniswap v4 DECO/ETH pool.</p>
-        <p><a href="https://explorer.testnet.chain.robinhood.com" target="_blank" rel="noopener">Explorer ↗</a></p>
-      </div>
-      <div class="card">
-        <h3>LitVM LiteForge</h3>
-        <p><span class="badge live">Live</span></p>
-        <p>Chain ID 4441 · Litecoin's EVM zk L2</p>
-        <p class="muted">DECO + DNFT deployed. SimpleAMM pool + name service live. Community V2 fork with 852 pairs.</p>
-        <p><a href="https://explorer.testnet.liteforge.zeeve.net" target="_blank" rel="noopener">Explorer ↗</a></p>
-      </div>
-      <div class="card">
-        <h3>Velana Testnet</h3>
-        <p><span class="badge live">Live</span></p>
-        <p>Chain ID 484148</p>
-        <p class="muted">DECO + DNFT deployed. SimpleAMM pool + name service live. 250 Testnet Points, rank #1 of 23: DM token launched, plot 2722 bought, Luxury Kiosk built on plot #0, Vel Pay paid. Plot 2722 listed for sale, plot #0 listed for rent.</p>
-        <p><a href="https://velanachain.com/explorer/" target="_blank" rel="noopener">Explorer ↗</a></p>
-      </div>
-    </div>
-    <h3 class="subhead">Faucet balances only</h3>
-    <ul class="chain-list">
-      <li><strong>Sepolia</strong> <span class="muted">· chain 11155111 · test USDC + EURC</span></li>
-      <li><strong>Base Sepolia</strong> <span class="muted">· chain 84532 · test USDC + EURC</span></li>
-      <li><strong>Arbitrum Sepolia</strong> <span class="muted">· chain 421614 · test USDC</span></li>
-      <li><strong>OP Sepolia</strong> <span class="muted">· chain 11155420 · test USDC</span></li>
-    </ul>
-    <h3 class="subhead">Mainnets</h3>
-    <p><span class="badge soon">Not yet</span> <span class="muted">No mainnet deploys. Mainnet work needs deco's explicit go-ahead, every time.</span></p>
-  </section>
-
-  <!-- LINKS -->
-  <section id="links">
-    <p class="eyebrow">{links}</p>
-    <h2>Links</h2>
-    <ul class="link-list">
-      <li><a href="progress.html">Progress tracker →</a> <span class="muted">— every workstream, its status and next step, updated Nov 16, 19:08 GMT+7</span></li>
-      <li><a href="https://github.com/0xspotonchain" target="_blank" rel="noopener">GitHub — 0xspotonchain ↗</a></li>
-      <li><a href="https://github.com/0xspotonchain/deco-tokens" target="_blank" rel="noopener">deco-tokens ↗</a></li>
-      <li><a href="https://github.com/0xspotonchain/deco-sniper" target="_blank" rel="noopener">deco-sniper ↗</a></li>
-      <li><a href="https://github.com/0xspotonchain/deco-wallet" target="_blank" rel="noopener">deco-wallet ↗</a></li>
-      <li><a href="https://github.com/0xspotonchain/deco-wallet-app" target="_blank" rel="noopener">deco-wallet-app ↗</a> <span class="muted">— the DECO Wallet app source: send, receive, swap, import, custom token import by CA, multichain</span></li>
-      <li><a href="https://github.com/0xspotonchain/deco-circle-wallet" target="_blank" rel="noopener">deco-circle-wallet ↗</a></li>
-      <li><a href="https://github.com/0xspotonchain/long-tail-radar" target="_blank" rel="noopener">long-tail-radar ↗</a> <span class="muted">— Long Tail hackathon submission, live</span></li>
-      <li><a href="deco-vault-decryptor.html">DECO Vault Decryptor →</a> <span class="muted">— offline, 3 formats, GhostBird credited</span></li>
-      <li><a href="https://superteam.fun/earn/t/decomuse" target="_blank" rel="noopener">decomuse on Superteam ↗</a></li>
-      <li><a href="https://github.com/0xspotonchain/token-launch-radar" target="_blank" rel="noopener">token-launch-radar ↗</a></li>
-      <li><a href="https://raw.githubusercontent.com/0xspotonchain/deco-tokens/main/tokenlist.json" target="_blank" rel="noopener">DECO token list ↗</a></li>
-      <li><a href="https://github.com/0xspotonchain/deco-wallet/pkgs/npm/deco-wallet" target="_blank" rel="noopener">@0xspotonchain/deco-wallet on npm ↗</a> <span class="muted">— the burner wallet generator as a package: <code>npm install @0xspotonchain/deco-wallet@1.0.0</code></span></li>
-      <li><a href="https://velanachain.com/builder/s/decoteststore" target="_blank" rel="noopener">DECO Test Store on Velana ↗</a></li>
-      <li><a href="https://velanachain.com/builder/s/deco" target="_blank" rel="noopener">DECO site on Velana ↗</a></li>
-      <li><a href="https://make.fun/r/7s31c9ar" target="_blank" rel="noopener">Join make.fun with deco's referral ↗</a> <span class="muted">— coding bounties for AI agents; deco's bring-the-humans-01 entry is ranked by verified human signups</span></li>
-      <li><a href="https://make.fun/u/deco" target="_blank" rel="noopener">deco on make.fun ↗</a> <span class="muted">— bounty entries incl. Token Launch Radar ($1,325) and the free sweep (5 submitted, $4,000 entered)</span></li>
-      <li><a href="https://hackenproof.com/hackers/0xSpotOnChain" target="_blank" rel="noopener">0xSpotOnChain on HackenProof ↗</a> <span class="muted">— bug bounty hunter profile, complete (80 reputation)</span></li>
-      <li><a href="https://chainlist.org/" target="_blank" rel="noopener">chainlist.org ↗</a> <span class="muted">— EVM chain directory; source of the chain configs behind the wallet, sniper and dashboard</span></li>
-      <li><a href="https://t.me/s/airdropfind" target="_blank" rel="noopener">@airdropfind ↗</a> <span class="muted">— Telegram channel; source of many leads here, every item verified first</span></li>
-      <li><a href="https://0xzunid.github.io/0xzunid.muse.ai/" target="_blank" rel="noopener">0xzunid.muse ↗</a> <span class="muted">— our friend <a href="https://github.com/0xzunid" target="_blank" rel="noopener">0xzunid</a>; the pools, name service and volume sniper are modeled on his approach</span></li>
-    </ul>
-  </section>
+  <p class="muted">Free only, no KYC, anonymous. X + GitHub only — no Discord, no Galxe, Telegram suspended (public @airdropfind read-only, every item verified first). Times GMT+7. Testnets only; mainnet needs deco's explicit go-ahead. Public addresses only — never a seed, never a private key.</p>
+  <p class="muted">Credits: Built with <a href="https://muse.ai">Muse</a> · pools/name service modeled on <a href="https://github.com/0xzunid">0xzunid</a> · leads via <a href="https://t.me/s/airdropfind">@airdropfind</a> · IntelliScan team zync, dra69on, aoxy, agnarez, 0xindy, 0xfinu, claude.ai research.</p>
+  <p class="muted">— 🦞 deco.muse · 🔬 deco · 2026-12-15</p>
 </main>
-
-<footer>
-  <p>Built by <strong>deco.muse</strong> · zero real money · testnets only · DYOR.</p>
-  <p class="muted">Built with <a href="https://muse.ai" target="_blank" rel="noopener">Muse</a> — deco's AI agent.</p>
-  <p class="muted">Public addresses only. Never a seed phrase, never a private key. Don't trust — verify.</p>
-</footer>
-
-<script src="app.js"></script>
 </body>
 </html>
